@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/6/w3.css">
+    <style>
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+        body {
+            background-color: #111713;
+            color: #F1EFE7;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+        header {
+            background-color: #34483B !important;
+            color: #F1EFE7 !important;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            padding: 15px 25px;
+        }
+        header span {
+            font-size: 30px;
+        }
+        nav a {
+            font-size: 18px;
+        }
+
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 60px;
+            padding: 70px 10%;
+            min-height: 500px;
+        }
+
+        .hero-image {
+            flex-shrink: 0;
+        }
+
+        .hero-image img {
+            width: 300px;
+            height: 350px;
+            object-fit: cover;
+            border: 2px solid #829681;
+            border-radius: 10px;
+        }
+
+        .hero-content {
+            max-width: 600px;
+        }
+
+        .hero-content h1 {
+            font-size: 45px;
+        }
+
+        .hero-content h1 span {
+            color: #829681;
+        }
+
+        .hero-content h3 {
+            font-size: 23px;
+            color: #A8B9A3;
+        }
+
+        .hero-content p {
+            font-size: 20px;
+            line-height: 1.7;
+        }
+
+        .hero-btn {
+            display: inline-block;
+            padding: 12px 22px;
+            margin-top: 15px;
+            background-color: #829681;
+            color: #111713;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .hero-btn:hover {
+            background-color: #C2D0B9;
+        }
+
+        /* Common Sections */
+
+        section {
+            padding: 35px 8%;
+        }
+
+        section h2 {
+            font-size: 35px;
+            color: #A8B9A3;
+        }
+
+        section p {
+            font-size: 20px;
+            line-height: 1.7;
+        }
+
+        /* Skills */
+
+        ul {
+            font-size: 22px;
+            line-height: 1.8;
+        }
+
+        section h4 {
+            font-size: 27px;
+        }
+
+        /* Projects */
+
+        .project-container {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .project-card {
+            width: 45%;
+            padding: 25px;
+            background-color: #202B23;
+            border: 1px solid #536A57;
+            border-left:4px solid #C2D0B9;
+            border-bottom :4px solid #C2D0B9;
+            border-radius: 10px;
+        }
+
+        .project-card h4 {
+            color: #C2D0B9;
+        }
+
+        .project-card p {
+            font-size: 19px;
+        }
+
+        /* Contact */
+
+        .contact-card {
+            padding: 20px;
+            border: 1px solid #829681;
+          
+            border-radius: 10px;
+            display: inline-block;
+        }
+
+        .contact-card a {
+            color: #A8B9A3;
+        }
+
+        /* Responsive Design */
+
+        @media (max-width: 768px) {
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                gap: 30px;
+                padding: 40px 20px;
+            }
+
+            .hero-image img {
+                width: 250px;
+                height: 300px;
+            }
+
+            .hero-content h1 {
+                font-size: 35px;
+            }
+
+            .project-card {
+                width: 100%;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header>
+
+        <div>
+            <span><b><i>MY PORTFOLIO</i></b></span>
+        </div>
+
+        <nav>
+            <a href="#home" class="w3-button w3-hover-dark-grey">Home</a>
+            <a href="#about" class="w3-button w3-hover-dark-grey">About</a>
+            <a href="#skills" class="w3-button w3-hover-dark-grey">Skills</a>
+            <a href="#projects" class="w3-button w3-hover-dark-grey">Projects</a>
+            <a href="#contact" class="w3-button w3-hover-dark-grey">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <main>
+
+      
+        <section class="hero" id="home">
+
+            <div class="hero-image">
+
+                <img src="c:\Users\Keta Amrutha\Pictures\Confident Professional Woman Portrait.jpg " alt="Amrutha">
+
+            </div>
+
+            <div class="hero-content">
+
+                <h1>Hi, I'm <span>Amrutha</span></h1>
+
+                <h3>Aspiring Software Developer | CSE</h3>
+
+                <p>
+                    Passionate about technology, problem-solving
+                    and building innovative solutions.
+                    Curious and learning every day.
+                </p>
+
+                <a href="#projects" class="hero-btn">
+                    Explore My Projects
+                </a>
+
+            </div>
+
+        </section>
+
+
+       
+        <section id="about">
+
+            <h2><b>About Me</b></h2>
+
+            <p>
+                Hello! I'm Amrutha, a computer science student
+                with a passion for technology.
+            </p>
+
+            <p>
+                I'm someone who loves to explore new skills
+                and technologies, and turning ideas into
+                reality through code. I'm continuously
+                improving my programming skills and working
+                on projects that help me gain practical experience.
+            </p>
+
+            <p>
+                I believe every new challenge is an opportunity
+                to learn something, and I'm always excited to
+                grow, experiment and create something meaningful.
+            </p>
+
+        </section>
+
+
+
+        <section id="skills">
+
+            <h2><b>My Skills</b></h2>
+
+            <p>
+                I have knowledge of the following technologies:
+            </p>
+
+            <ul>
+                <li>C Programming</li>
+                <li>SQL</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Basic Java</li>
+            </ul>
+
+            <h4>Currently Learning</h4>
+
+            <ul>
+                <li>Python</li>
+                <li>Data Structures and Algorithms</li>
+            </ul>
+
+        </section>
+
+        <section id="projects">
+
+            <h2>My Projects</h2>
+
+            <div class="project-container">
+
+                <div class="project-card">
+
+                    <h4>Cultural Heritage Preservation</h4>
+
+                    <p>
+                        A Smart India Hackathon project focused
+                        on cultural heritage preservation through
+                        innovative technologies.
+                    </p>
+
+                </div>
+
+
+                <div class="project-card">
+
+                    <h4>Intelligent Hazard Identification</h4>
+
+                    <p>
+                        An intelligent system for identifying
+                        hazard-based red zones, assessing carrying
+                        capacity and identifying relocation needs
+                        for vulnerable habitations.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+       
+
+        <section id="contact">
+
+            <h2>Contact Details</h2>
+
+            <p>I'd like to connect with you!</p>
+
+            <div class="contact-card">
+
+                <p>
+                    <strong>Email:</strong>
+
+                    <a href="mailto:n230548@rguktn.ac.in">
+                        n230548@rguktn.ac.in
+                    </a>
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>
